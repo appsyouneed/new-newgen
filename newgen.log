@@ -1,0 +1,3840 @@
+[Mode] --novidgen: vidgen is DISABLED for this session — no Wan / F5-TTS / Foley / MuseTalk files will be downloaded or loaded. Restart without -novidgen to enable the video tab.
+[EarlyPatch] gradio/oauth.py already clean
+[EarlyPatch] gradio_client/utils.py already clean
+[VersionCheck] torch ✓
+[SelfHeal] OpenCV missing CascadeClassifier (likely opencv-python-headless) — reinstalling opencv-python...
+[SelfHeal] Installing opencv-python...
+[SelfHeal] opencv-python installed — will be active on next generation ✓
+[VersionCheck] diffusers 0.37.1 ?
+[VersionCheck] transformers 4.55.4 ?
+[VersionCheck] gradio 4.43.0 ?
+[Patch] gradio/oauth.py already correctly patched
+[Patch] gradio_client/utils.py already correctly patched
+[VersionCheck] diffusers 0.37.1 ?
+[StartupFix] diffusers backend availability cache reset.
+[GPUProfile] NVIDIA GeForce RTX 5080 | VRAM 15.5 GB | sm_120 | high_vram=False | torch_index=https://download.pytorch.org/whl/cu128 | mmcv_arches=8.0;8.6;8.9;9.0
+[AudioEngine] skipped — vidgen disabled (--novidgen).
+Video model: WAMU v2  Wan 2.2 I2V Lightning merge (NSFW-capable)
+ PICGEN MODE: Loading Qwen to GPU first for immediate use...
+ AGGRESSIVE LOADING: Qwen Image Edit pipeline...
+[picgen] model_index.json found — loading from disk (/media/dev/Storage 21/.system/generators/newgen/models/Qwen-Image-Edit-2511)...
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?steps/s]Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:01,  4.39steps/s]
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?steps/s][A
+Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:00,  8.02steps/s][A
+Loading checkpoint shards:  40%|████      | 2/5 [00:00<00:00,  7.14steps/s][A
+Loading checkpoint shards:  60%|██████    | 3/5 [00:00<00:00,  7.86steps/s][A
+Loading checkpoint shards:  80%|████████  | 4/5 [00:00<00:00,  8.38steps/s][ALoading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00,  9.83steps/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:01,  2.23steps/s]Loading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  3.93steps/s]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?steps/s][A
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  8.32steps/s][ALoading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 19.11steps/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  3.90steps/s]Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  3.69steps/s]
+[picgen] NSFW weights not found on disk — will download separately.
+[picgen] NSFW already merged in pre-merged model — skipping merge step.
+    [fp8] 15 GB card uses sequential offload — keeping the transformer bf16 so picgen stays sharp.
+    [pic] STREAMED block offload on cuda:0: 10/60 blocks resident, 50 streamed from pinned RAM.
+    [fa3] skipped on sm_120 (FlashAttention-3 is Hopper-only) — using SDPA.
+    [optimize] Transformer: channels-last memory format (5-15% faster on Ada/Ampere, zero quality impact).
+    [vae] full-frame decode enabled (15 GB card) — sharp images, no tile seams.
+ QWEN READY (model-CPU-offload) in 55.1s - Picgen functional!
+[AutorunAPI] listening on 127.0.0.1:7861  (SSH-tunnel only)
+ GRADIO LAUNCHING  Qwen on GPU, picgen ready immediately.
+[Auth] Persistent cookie authentication enabled (30-day sessions)
+Running on local URL:  http://0.0.0.0:7860
+
+To create a public link, set `share=True` in `launch()`.
+[startup] Gradio HTTP server is up — waiting for model...
+[startup] Waiting for Qwen model... ready
+
+==================================================================================
+  ✅ NEWGEN READY — everything is running and ready to use.
+  OPEN IN BROWSER:  https://ethernet-etc-restaurants-spokesman.trycloudflare.com
+==================================================================================
+
+PEND
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+PEND
+Cleaned up /tmp/gradio
+2/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+ERROR:    Exception in ASGI application
+  + Exception Group Traceback (most recent call last):
+  |   File "/opt/python-shared/uvicorn/protocols/http/h11_impl.py", line 411, in run_asgi
+  |     result = await app(  # type: ignore[func-returns-value]
+  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/opt/python-shared/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+  |     return await self.app(scope, receive, send)
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/opt/python-shared/fastapi/applications.py", line 1054, in __call__
+  |     await super().__call__(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/applications.py", line 113, in __call__
+  |     await self.middleware_stack(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 187, in __call__
+  |     raise exc
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 165, in __call__
+  |     await self.app(scope, receive, _send)
+  |   File "/opt/python-shared/gradio/route_utils.py", line 760, in __call__
+  |     await self.app(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 62, in __call__
+  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 62, in wrapped_app
+  |     raise exc
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 51, in wrapped_app
+  |     await app(scope, receive, sender)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 715, in __call__
+  |     await self.middleware_stack(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 735, in app
+  |     await route.handle(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 288, in handle
+  |     await self.app(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 76, in app
+  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 62, in wrapped_app
+  |     raise exc
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 51, in wrapped_app
+  |     await app(scope, receive, sender)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 74, in app
+  |     await response(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/responses.py", line 250, in __call__
+  |     async with anyio.create_task_group() as task_group:
+  |   File "/opt/python-shared/anyio/_backends/_asyncio.py", line 847, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/opt/python-shared/anyio/_core/_tasks.py", line 327, in _run_coro
+    |     retval = await self._coro
+    |              ^^^^^^^^^^^^^^^^
+    |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/responses.py", line 253, in wrap
+    |     await func()
+    |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/responses.py", line 242, in stream_response
+    |     async for chunk in self.body_iterator:
+    |   File "/opt/python-shared/gradio/routes.py", line 1008, in sse_stream
+    |     raise e
+    |   File "/opt/python-shared/gradio/routes.py", line 981, in sse_stream
+    |     ].remove(message.event_id)
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^
+    | KeyError: '55733811b9c94c87806fc1587b270985'
+    +------------------------------------
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+ERROR:    Exception in ASGI application
+  + Exception Group Traceback (most recent call last):
+  |   File "/opt/python-shared/uvicorn/protocols/http/h11_impl.py", line 411, in run_asgi
+  |     result = await app(  # type: ignore[func-returns-value]
+  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/opt/python-shared/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+  |     return await self.app(scope, receive, send)
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/opt/python-shared/fastapi/applications.py", line 1054, in __call__
+  |     await super().__call__(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/applications.py", line 113, in __call__
+  |     await self.middleware_stack(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 187, in __call__
+  |     raise exc
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 165, in __call__
+  |     await self.app(scope, receive, _send)
+  |   File "/opt/python-shared/gradio/route_utils.py", line 760, in __call__
+  |     await self.app(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 62, in __call__
+  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 62, in wrapped_app
+  |     raise exc
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 51, in wrapped_app
+  |     await app(scope, receive, sender)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 715, in __call__
+  |     await self.middleware_stack(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 735, in app
+  |     await route.handle(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 288, in handle
+  |     await self.app(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 76, in app
+  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 62, in wrapped_app
+  |     raise exc
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 51, in wrapped_app
+  |     await app(scope, receive, sender)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 74, in app
+  |     await response(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/responses.py", line 250, in __call__
+  |     async with anyio.create_task_group() as task_group:
+  |   File "/opt/python-shared/anyio/_backends/_asyncio.py", line 847, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/opt/python-shared/anyio/_core/_tasks.py", line 327, in _run_coro
+    |     retval = await self._coro
+    |              ^^^^^^^^^^^^^^^^
+    |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/responses.py", line 253, in wrap
+    |     await func()
+    |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/responses.py", line 242, in stream_response
+    |     async for chunk in self.body_iterator:
+    |   File "/opt/python-shared/gradio/routes.py", line 1008, in sse_stream
+    |     raise e
+    |   File "/opt/python-shared/gradio/routes.py", line 981, in sse_stream
+    |     ].remove(message.event_id)
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^
+    | KeyError: '5920dc6a06c64e0f96b5b63433ded864'
+    +------------------------------------
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+ERROR:    Exception in ASGI application
+  + Exception Group Traceback (most recent call last):
+  |   File "/opt/python-shared/uvicorn/protocols/http/h11_impl.py", line 411, in run_asgi
+  |     result = await app(  # type: ignore[func-returns-value]
+  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/opt/python-shared/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+  |     return await self.app(scope, receive, send)
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/opt/python-shared/fastapi/applications.py", line 1054, in __call__
+  |     await super().__call__(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/applications.py", line 113, in __call__
+  |     await self.middleware_stack(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 187, in __call__
+  |     raise exc
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 165, in __call__
+  |     await self.app(scope, receive, _send)
+  |   File "/opt/python-shared/gradio/route_utils.py", line 760, in __call__
+  |     await self.app(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 62, in __call__
+  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 62, in wrapped_app
+  |     raise exc
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 51, in wrapped_app
+  |     await app(scope, receive, sender)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 715, in __call__
+  |     await self.middleware_stack(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 735, in app
+  |     await route.handle(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 288, in handle
+  |     await self.app(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 76, in app
+  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 62, in wrapped_app
+  |     raise exc
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 51, in wrapped_app
+  |     await app(scope, receive, sender)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 74, in app
+  |     await response(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/responses.py", line 250, in __call__
+  |     async with anyio.create_task_group() as task_group:
+  |   File "/opt/python-shared/anyio/_backends/_asyncio.py", line 847, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/opt/python-shared/anyio/_core/_tasks.py", line 327, in _run_coro
+    |     retval = await self._coro
+    |              ^^^^^^^^^^^^^^^^
+    |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/responses.py", line 253, in wrap
+    |     await func()
+    |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/responses.py", line 242, in stream_response
+    |     async for chunk in self.body_iterator:
+    |   File "/opt/python-shared/gradio/routes.py", line 1008, in sse_stream
+    |     raise e
+    |   File "/opt/python-shared/gradio/routes.py", line 943, in sse_stream
+    |     raise HTTPException(
+    | fastapi.exceptions.HTTPException: 404: Session not found.
+    +------------------------------------
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+ERROR:    Exception in ASGI application
+  + Exception Group Traceback (most recent call last):
+  |   File "/opt/python-shared/uvicorn/protocols/http/h11_impl.py", line 411, in run_asgi
+  |     result = await app(  # type: ignore[func-returns-value]
+  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/opt/python-shared/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+  |     return await self.app(scope, receive, send)
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/opt/python-shared/fastapi/applications.py", line 1054, in __call__
+  |     await super().__call__(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/applications.py", line 113, in __call__
+  |     await self.middleware_stack(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 187, in __call__
+  |     raise exc
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 165, in __call__
+  |     await self.app(scope, receive, _send)
+  |   File "/opt/python-shared/gradio/route_utils.py", line 760, in __call__
+  |     await self.app(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 62, in __call__
+  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 62, in wrapped_app
+  |     raise exc
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 51, in wrapped_app
+  |     await app(scope, receive, sender)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 715, in __call__
+  |     await self.middleware_stack(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 735, in app
+  |     await route.handle(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 288, in handle
+  |     await self.app(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 76, in app
+  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 62, in wrapped_app
+  |     raise exc
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 51, in wrapped_app
+  |     await app(scope, receive, sender)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 74, in app
+  |     await response(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/responses.py", line 250, in __call__
+  |     async with anyio.create_task_group() as task_group:
+  |   File "/opt/python-shared/anyio/_backends/_asyncio.py", line 847, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/opt/python-shared/anyio/_core/_tasks.py", line 327, in _run_coro
+    |     retval = await self._coro
+    |              ^^^^^^^^^^^^^^^^
+    |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/responses.py", line 253, in wrap
+    |     await func()
+    |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/responses.py", line 242, in stream_response
+    |     async for chunk in self.body_iterator:
+    |   File "/opt/python-shared/gradio/routes.py", line 1008, in sse_stream
+    |     raise e
+    |   File "/opt/python-shared/gradio/routes.py", line 981, in sse_stream
+    |     ].remove(message.event_id)
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^
+    | KeyError: '7ffbb1ea897843c3bbf752d10a1a47d8'
+    +------------------------------------
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+ERROR:    Exception in ASGI application
+  + Exception Group Traceback (most recent call last):
+  |   File "/opt/python-shared/uvicorn/protocols/http/h11_impl.py", line 411, in run_asgi
+  |     result = await app(  # type: ignore[func-returns-value]
+  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/opt/python-shared/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+  |     return await self.app(scope, receive, send)
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/opt/python-shared/fastapi/applications.py", line 1054, in __call__
+  |     await super().__call__(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/applications.py", line 113, in __call__
+  |     await self.middleware_stack(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 187, in __call__
+  |     raise exc
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 165, in __call__
+  |     await self.app(scope, receive, _send)
+  |   File "/opt/python-shared/gradio/route_utils.py", line 760, in __call__
+  |     await self.app(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 62, in __call__
+  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 62, in wrapped_app
+  |     raise exc
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 51, in wrapped_app
+  |     await app(scope, receive, sender)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 715, in __call__
+  |     await self.middleware_stack(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 735, in app
+  |     await route.handle(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 288, in handle
+  |     await self.app(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 76, in app
+  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 62, in wrapped_app
+  |     raise exc
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 51, in wrapped_app
+  |     await app(scope, receive, sender)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/routing.py", line 74, in app
+  |     await response(scope, receive, send)
+  |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/responses.py", line 250, in __call__
+  |     async with anyio.create_task_group() as task_group:
+  |   File "/opt/python-shared/anyio/_backends/_asyncio.py", line 847, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/opt/python-shared/anyio/_core/_tasks.py", line 327, in _run_coro
+    |     retval = await self._coro
+    |              ^^^^^^^^^^^^^^^^
+    |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/responses.py", line 253, in wrap
+    |     await func()
+    |   File "/media/dev/Storage 21/.system/generators/newgen/.app-venv/lib/python3.12/site-packages/starlette/responses.py", line 242, in stream_response
+    |     async for chunk in self.body_iterator:
+    |   File "/opt/python-shared/gradio/routes.py", line 1008, in sse_stream
+    |     raise e
+    |   File "/opt/python-shared/gradio/routes.py", line 981, in sse_stream
+    |     ].remove(message.event_id)
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^
+    | KeyError: '62a72a38d14f4a4980fbdb4120f62d3f'
+    +------------------------------------
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=1, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
+PEND
+Cleaned up /tmp/gradio
+1/4
+2/4
+3/4
+4/4
+[DEBUG] _apply_face_preservation called: face_match=False, num_inputs=2, num_outputs=1
+[DEBUG] _apply_face_preservation: early return (_FACE_BLEND_ENABLED=True, face_match=False, has_images=True)
+DONE
