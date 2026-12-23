@@ -1565,6 +1565,37 @@ def _media_store_release_prefix(prefix: str):
 
 VIDGEN_TMP_DIR = Path(os.path.join(SCRIPT_DIR, "tmp", "gradio"))
 
+# ---------------------------------------------------------------------------
+# VPS build: keep every generated photo and video.
+#   * Each picgen image and each finished vidgen video is also saved (hard link, so no
+#     extra disk space) under  <app folder>/tmp/saved/picgen/  and  .../tmp/saved/vidgen/
+#   * Automatic clearing / deleting of outputs is DISABLED. Only the manual
+#     "Clear Storage" buttons still clear things (and they never touch tmp/saved).
+# Set NEWGEN_KEEP_OUTPUTS=0 to restore the old auto-clearing behaviour.
+# NEWGEN_SAVED_DIR overrides the save location.
+# ---------------------------------------------------------------------------
+KEEP_OUTPUTS = os.environ.get("NEWGEN_KEEP_OUTPUTS", "1").strip().lower() not in ("0", "false", "no", "off")
+SAVED_OUTPUT_DIR = Path(os.environ.get("NEWGEN_SAVED_DIR") or os.path.join(SCRIPT_DIR, "tmp", "saved"))
+
+
+def _save_output_copy(src_path, kind: str):
+    """Keep a permanent copy of a generated file in tmp/saved/<kind>/ (kind: picgen|vidgen).
+    Hard-links when possible, else copies. Never raises: saving must not break generation."""
+    try:
+        src = str(src_path)
+        dst_dir = SAVED_OUTPUT_DIR / kind
+        dst_dir.mkdir(parents=True, exist_ok=True)
+        dst = dst_dir / os.path.basename(src)
+        if dst.exists():
+            return
+        try:
+            os.link(src, dst)
+        except OSError:
+            shutil.copy2(src, dst)
+        print(f"[saved] {kind}: {dst}", flush=True)
+    except Exception as _e:
+        print(f"[saved] could not keep a copy of {src_path} (non-fatal): {_e}", flush=True)
+
 
 @_pt.traced("video.write_tmp", lambda a, k: f"bytes={len(a[0]) if a else 0}")
 def _write_video_tmp(data: bytes, filename: str) -> str:
@@ -1575,15 +1606,21 @@ def _write_video_tmp(data: bytes, filename: str) -> str:
     VIDGEN_TMP_DIR.mkdir(parents=True, exist_ok=True)
     path = VIDGEN_TMP_DIR / filename
     path.write_bytes(data)
+    # Keep every real output (not the transient streaming previews).
+    if KEEP_OUTPUTS and not filename.startswith("vidgen_preview"):
+        _save_output_copy(path, "vidgen")
     return str(path)
 
 
-def _delete_video_tmp(path: str):
+def _delete_video_tmp(path: str, force: bool = False):
     """Delete a video tmp file. Called after the browser has downloaded it.
     
     Safe to call even if the file no longer exists (e.g. already cleaned up
     by _do_clear_storage). Silent no-op in that case.
+    With KEEP_OUTPUTS (VPS build) this does nothing unless force=True.
     """
+    if KEEP_OUTPUTS and not force:
+        return
     try:
         if path and os.path.exists(path):
             os.unlink(path)
@@ -8458,7 +8495,7 @@ def generate_video(
                         yield preview_path, preview_path, gr.update(visible=False, value="")
                         # Clean up the preview tmp file — the browser has already
                         # received it and the final video will replace it.
-                        _delete_video_tmp(preview_path)
+                        _delete_video_tmp(preview_path, force=True)  # previews are transient, not outputs
                 except Exception as _prev_e:
                     print(f"[Streaming] preview yield failed (non-fatal): {_prev_e}")
             # ------------------------------------------------------------------
@@ -12375,7 +12412,10 @@ _PICGEN_STASH_MAX = 256
 
 def _clear_previous_picgen_outputs():
     """Delete previously generated picgen output files. Called only when the
-    user clicks Generate again, so finished images stay downloadable until then."""
+    user clicks Generate again, so finished images stay downloadable until then.
+    Disabled on the VPS build (KEEP_OUTPUTS): every picgen image is kept."""
+    if KEEP_OUTPUTS:
+        return
     import glob as _g
     bases = [os.path.join(SCRIPT_DIR, "tmp", "gradio")]
     _env = os.environ.get("GRADIO_TEMP_DIR")
@@ -12856,10 +12896,13 @@ def _full_gpu_cleanup(offload_pipelines=True):
                     torch.cuda.synchronize()
 
 
-def _do_clear_storage():
+def _do_clear_storage(force: bool = False):
     """
     Module-level storage clear helper called by infer_with_preclear(),
     autorun_generate(), and autorun_push_generate().
+
+    VPS build: automatic calls are no-ops while KEEP_OUTPUTS is on (all photos/videos are
+    kept). Only the manual Clear Storage buttons pass force=True. tmp/saved is never touched.
 
     With the in-memory pipeline, 'clearing storage' means:
       1. Releasing all transient _media_store entries (videos, picgen images,
@@ -12870,6 +12913,9 @@ def _do_clear_storage():
 
     Returns the count of released/deleted items.
     """
+    if KEEP_OUTPUTS and not force:
+        return 0
+
     import shutil as _shutil
 
     count = 0
@@ -13775,6 +13821,8 @@ def infer(
         # path. The output is only viewed on screen, so file size is irrelevant.
         img.save(fpath, format="PNG", compress_level=1)
         filepaths.append(fpath)
+        if KEEP_OUTPUTS:
+            _save_output_copy(fpath, "picgen")
 
     urls_json = json.dumps(filepaths)
 
@@ -14932,14 +14980,14 @@ with gr.Blocks(css=css) as demo:
 
     def clear_storage():
         """Release stored media without disturbing warm model residency."""
-        cleaned = _do_clear_storage()
+        cleaned = _do_clear_storage(force=True)
         return gr.update(visible=True, value=f"? Cleared {cleaned} upload(s).")
 
     def clear_storage_full():
         """Explicit user cleanup frees uploads and GPU caches. It leaves the active
         model on the GPU: unloading it only made the next generation (and every tab
         switch afterwards) re-upload the whole model."""
-        cleaned = _do_clear_storage()
+        cleaned = _do_clear_storage(force=True)
         _full_gpu_cleanup(offload_pipelines=False)
         return gr.update(visible=True, value=f"? Cleared {cleaned} upload(s) and GPU caches.")
 

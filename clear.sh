@@ -4,6 +4,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 echo "=== Clearing temporary and output files ==="
 
+# NOTE: saved photos/videos live in tmp/saved/{picgen,vidgen} and are NEVER touched here.
 # --- 1. Clear tmp/gradio (everything except vibe_edit_history) ---
 GRADIO_DIR="$SCRIPT_DIR/tmp/gradio"
 

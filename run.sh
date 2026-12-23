@@ -85,20 +85,38 @@ ensure_cloudflared() {
 
     # ── 3. Start tunnel — quick URL mode (no Cloudflare account needed) ───
     rm -f "$CLOUDFLARE_URL_FILE" "$CLOUDFLARED_LOG"
-    nohup setsid "$CLOUDFLARED_BIN" tunnel --url http://localhost:7860 \
+    # VPS/container fixes:
+    #  * 127.0.0.1, not "localhost": localhost can resolve to IPv6 ::1 while Gradio only
+    #    listens on IPv4, which makes the tunnel return errors / hang.
+    #  * --protocol http2 (TCP/443): the default QUIC (UDP/7844) is blocked on many GPU
+    #    hosts (vast.ai, simplepod.io), so the URL prints but the tunnel never connects.
+    #  * --edge-ip-version 4: avoids hosts without working IPv6.
+    nohup setsid "$CLOUDFLARED_BIN" tunnel --no-autoupdate --protocol http2 --edge-ip-version 4 \
+        --url http://127.0.0.1:7860 \
         > "$CLOUDFLARED_LOG" 2>&1 &
     echo $! > "$CLOUDFLARED_PID_FILE"
     echo "[cloudflare] Tunnel started (PID $!), waiting for URL..."
 
-    # ── 4. Wait up to 30 s for the trycloudflare.com URL to appear ────────
-    local CF_URL=""
-    for i in $(seq 1 30); do
+    # ── 4. Wait for the URL AND for a registered edge connection (up to 60 s) ──
+    # The URL appears in the log before the tunnel can serve traffic; opening it too early
+    # (or when registration never succeeds) shows a page that never loads.
+    local CF_URL="" CF_CONNECTED=0
+    for i in $(seq 1 60); do
         sleep 1
         CF_URL=$(grep -oE 'https://[a-zA-Z0-9-]+\.trycloudflare\.com' "$CLOUDFLARED_LOG" 2>/dev/null | head -1)
-        if [ -n "$CF_URL" ]; then
+        if grep -q "Registered tunnel connection" "$CLOUDFLARED_LOG" 2>/dev/null; then
+            CF_CONNECTED=1
+        fi
+        if [ -n "$CF_URL" ] && [ "$CF_CONNECTED" = "1" ]; then
             break
         fi
     done
+    if [ -n "$CF_URL" ] && [ "$CF_CONNECTED" != "1" ]; then
+        echo "[cloudflare] WARNING: URL issued but the tunnel has NOT connected to Cloudflare yet."
+        echo "[cloudflare] Last cloudflared log lines (full log: $CLOUDFLARED_LOG):"
+        tail -n 8 "$CLOUDFLARED_LOG" 2>/dev/null | sed 's/^/    /'
+        echo "[cloudflare] If this persists, use the host's own port mapping for 7860 instead."
+    fi
 
     if [ -n "$CF_URL" ]; then
         echo "$CF_URL" > "$CLOUDFLARE_URL_FILE"
