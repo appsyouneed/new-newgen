@@ -188,6 +188,17 @@ OLD_CUDA_PKGS="$(installed_pkgs '^(cuda-|libcublas|libcufft|libcurand|libcusolve
     | grep -E -- '-(11|12|13)-[0-9]+(-config-common)?$' | grep -Ev -- '-12-8($|-)' || true)"
 UBUNTU_CUDA_PKGS="$(installed_pkgs '^(nvidia-cuda-toolkit|nvidia-cuda-dev|nvidia-cuda-gdb|nvidia-cuda-toolkit-doc|nvidia-cudnn)$')"
 
+# Containers (vast.ai / simplepod.io images often ship CUDA 12.x/13.x toolkits): do NOT purge
+# them. Removing a half-selected set breaks apt's dependency resolution, and it is unnecessary:
+# torch bundles its own CUDA runtime and CUDA 12.8 installs side by side in /usr/local/cuda-12.8
+# (the launchers set CUDA_HOME explicitly), so other toolkits are simply left alone.
+KEPT_CUDA_PKGS=""
+if [ "$IN_CONTAINER" = "1" ]; then
+    KEPT_CUDA_PKGS="$OLD_CUDA_PKGS$UBUNTU_CUDA_PKGS"
+    OLD_CUDA_PKGS=""
+    UBUNTU_CUDA_PKGS=""
+fi
+
 OLD_VENVS=""
 for _v in .app-venv .chatterbox-venv .foley-venv .musetalk-venv .mmaudio-venv; do
     if [ "$_v" != ".app-venv" ] && [ "$KEEP_SUBVENVS" = "1" ]; then continue; fi
@@ -209,6 +220,8 @@ else
 fi
 if [ -n "$OLD_CUDA_PKGS" ]; then
     echo "Old CUDA pkgs    : $(echo "$OLD_CUDA_PKGS" | wc -l) package(s) will be purged (e.g. $(echo "$OLD_CUDA_PKGS" | head -3 | tr '\n' ' '))"
+elif [ -n "$KEPT_CUDA_PKGS" ]; then
+    echo "Other CUDA pkgs  : $(echo "$KEPT_CUDA_PKGS" | grep -c .) package(s) preinstalled in this container — LEFT IN PLACE (CUDA 12.8 installs alongside)"
 else
     echo "Old CUDA pkgs    : none"
 fi
@@ -263,16 +276,25 @@ if [ -n "$OLD_CUDA_PKGS$UBUNTU_CUDA_PKGS" ]; then
     # shellcheck disable=SC2086
     if [ -n "$_DRV_PKGS" ]; then apt-mark manual $_DRV_PKGS >/dev/null 2>&1 || true; fi
     # shellcheck disable=SC2086
-    apt_get purge -y $OLD_CUDA_PKGS $UBUNTU_CUDA_PKGS
+    if ! apt_get purge -y $OLD_CUDA_PKGS $UBUNTU_CUDA_PKGS; then
+        # apt could not resolve the removal (partial set / held packages). Remove the exact
+        # selected packages with dpkg, ignoring inter-package dependencies, then repair apt.
+        echo "  apt purge failed — falling back to dpkg --purge --force-depends ..."
+        # shellcheck disable=SC2086
+        dpkg --purge --force-depends $OLD_CUDA_PKGS $UBUNTU_CUDA_PKGS || true
+        apt_get install -y -f || true
+    fi
     # NOTE: deliberately no 'apt autoremove' — it could take the driver with it.
 fi
-for _c in /usr/local/cuda-*; do
-    if [ -e "$_c" ] && [ "$_c" != "$CUDA_DIR" ]; then echo "  removing leftover $_c"; rm -rf "$_c"; fi
-done
-if [ ! -d "$CUDA_DIR" ]; then rm -f /usr/local/cuda; fi
-for _f in /etc/apt/sources.list.d/cuda*.list /etc/apt/sources.list.d/cuda*.sources; do
-    if [ -e "$_f" ]; then rm -f "$_f"; fi
-done
+if [ "$IN_CONTAINER" != "1" ]; then
+    for _c in /usr/local/cuda-*; do
+        if [ -e "$_c" ] && [ "$_c" != "$CUDA_DIR" ]; then echo "  removing leftover $_c"; rm -rf "$_c"; fi
+    done
+    if [ ! -d "$CUDA_DIR" ]; then rm -f /usr/local/cuda; fi
+    for _f in /etc/apt/sources.list.d/cuda*.list /etc/apt/sources.list.d/cuda*.sources; do
+        if [ -e "$_f" ]; then rm -f "$_f"; fi
+    done
+fi
 
 # ----------------------------------------------------------------- NVIDIA driver (only if needed)
 if [ "$DRIVER_OK" != "1" ]; then
